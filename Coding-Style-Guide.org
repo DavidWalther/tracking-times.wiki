@@ -1,0 +1,44 @@
+* Purpose of this document.
+For everyones peace of mind this document will provide common rules every one can rely on and refer to. It will contain DOs and DON'Ts for the codebase so we all are on the same side.
+
+** Naming
+*** Formal stuff
++ Use lowerCamelCase for functions
++ Use lowerCamelCase for Variables
++ Use UpperCamelCase for Types
++ Use CAPS for Constants
+
+Name things by what they are used for. Think about everyone else who will read your code. Also prefer long descriptive names over short cryptic ones. It's easier to read/understand `numberOfMatchingItems` than `count`.
+
+Names for variables and functions must be speaking. 
+The name of a variable must describe what is stored inside.
+The name of a function must tell the reader what it is doing without any need of reading the code.
+
+
+* Structure
+
+** Indention
+Use 2 Spaces for indention
+
+** Conditions
+*** if-statements
+Always use brackets for if-statments -even for oneliners- 
+
+* Concepts
+*** avoid else-statements
+Prefer positiv over negative logic. 
+
+Example:
+
+#+BEGIN_EXAMPLE
+function checkPhrase(String phrase) {
+  if(phrase == 'criteria1') {
+    do actionA;
+  } else {
+    do actionB;
+  }
+}
+#+END_EXAMPLE
+
+The execution of actionB will happen alway except the single case the if is checking for. Be aware that actionB needs to handle every future situation even those you didn't plan to use the function for.
+
