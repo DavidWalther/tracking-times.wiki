@@ -28,7 +28,7 @@ Always use brackets for if-statments -even for oneliners-
 *** avoid else-statements
 Prefer positiv over negative logic. 
 
-Example:
+*Example:*
 
 #+BEGIN_EXAMPLE
 function checkPhrase(String phrase) {
@@ -42,7 +42,7 @@ function checkPhrase(String phrase) {
 
 The execution of actionB will happen always except for the single case which the "if" is checking for. Be aware that actionB needs to handle every future situation even those you didn't plan to use the function for.
 
-prefere instead:
+*Prefere instead:*
 
 #+BEGIN_EXAMPLE
 function checkPhrase(String phrase) {
